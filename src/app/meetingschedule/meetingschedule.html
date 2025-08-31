@@ -1,0 +1,28 @@
+<form (ngSubmit)="save()" #memberForm="ngForm">
+<label>Meeting id</label>
+  <input type="text" [(ngModel)]="meeting.id"name="id"required><br><br>
+
+  <label>Meeting Topic:</label>
+  <input type="text" [(ngModel)]="meeting.meetingTopic" name="meetingTopic" required><br><br>
+
+  <label>Number of People:</label>
+  <input type="number" [(ngModel)]="meeting.numberOfPeople" name="numberOfPeople" required><br><br>
+
+  <label>Start Time:</label>
+  <input type="datetime-local" [(ngModel)]="meeting.startTime" name="startTime" required><br><br>
+
+  <label>Phone Number:</label>
+  <input type="tel" [(ngModel)]="meeting.phoneNumber" name="phoneNumber" required pattern="[0-9+]{10,15}"><br><br>
+
+  <label>Mode of Meeting:</label>
+  <select [(ngModel)]="meeting.modeOfMeeting" name="modeOfMeeting" required>
+    <option value="" disabled selected>Select mode</option>
+    <option value="Online">Online</option>
+    <option value="Offline">Offline</option>
+    <option value="Hybrid">Hybrid</option>
+  </select><br><br>
+
+  <button type="submit" [disabled]="!memberForm.form.valid">Save</button>
+</form>
+
+<p style="color:red">{{message}}</p>

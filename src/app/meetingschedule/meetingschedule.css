@@ -1,0 +1,72 @@
+
+form {
+  background: #f9f9f9;
+  padding: 25px;
+  border-radius: 10px;
+  max-width: 450px;
+  margin: 30px auto;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+/* Labels */
+form label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Inputs and Select */
+form input, 
+form select {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 18px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: border 0.2s ease;
+}
+
+form input:focus, 
+form select:focus {
+  border-color: #4a90e2;
+  outline: none;
+}
+
+/* Button */
+form button {
+  background: linear-gradient(45deg, #4a90e2, #007bff);
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+  width: 100%;
+}
+
+form button:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
+
+form button:hover:not(:disabled) {
+  background: linear-gradient(45deg, #007bff, #0056b3);
+}
+
+/* Message text */
+p {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 14px;
+}
+p[style*="red"] {
+  color: red;
+}
+p[style*="green"] {
+  color: green;
+}

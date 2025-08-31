@@ -1,0 +1,37 @@
+<div class="dashboard-container">
+
+  <!-- Sidebar (fixed) -->
+  <div class="sidebar">
+    
+    <ul>
+
+      <!--<li><a routerLink="/login" routerLinkActive="active">Login</a></li>-->
+      <!--<li><a routerLink="/register" routerLinkActive="active">Register</a></li>-->
+      <li><a routerLink="/dashboard" routerLinkActive="active">Dashboard</a></li>
+
+      <li><a routerLink="/meetingschedule" routerLinkActive="active">Meeting Schedule</a></li>
+    </ul>
+  </div>
+
+  <!-- Main Content (dynamic pages load here) -->
+  <div class="main-content">
+
+    <!-- Optional top bar -->
+    <div class="top-bar" >
+      <h3>Client Management System</h3> 
+     <div class="auth-section">
+      <span *ngIf="!isLoggedIn">
+      <button class="login-btn" routerLink="/login">Login</button>
+    </span>
+      <span *ngIf="isLoggedIn">
+        Welcome, {{ userName }}
+        <button class="logout-btn" (click)="logout()">Logout</button>
+      </span></div></div>
+
+    <!-- Page content -->
+    <div class="page-content">
+      <router-outlet></router-outlet>
+    </div>
+  </div>
+
+</div>

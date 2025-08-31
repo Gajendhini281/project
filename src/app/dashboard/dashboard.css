@@ -1,0 +1,131 @@
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f5f6fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #1e293b; /* dark navy */
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  padding-top: 20px;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.15);
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.sidebar ul li {
+  margin: 10px 0;
+}
+
+.sidebar ul li a {
+  display: block;
+  padding: 12px 18px;
+  text-decoration: none;
+  color: #d1d5db;
+  font-size: 15px;
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul li a:hover,
+.sidebar ul li a.active {
+  background: #334155;
+  color: #fff;
+  border-left: 3px solid #3b82f6; /* blue highlight */
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Top Bar */
+.top-bar {
+  height: 60px;
+  background: #ffffff;
+  display: flex;
+  justify-content: space-between; /* spread left & right */
+  align-items: center;
+  padding: 0 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
+}
+
+
+.top-bar span {
+  font-size: 15px;
+  color: #333;
+  margin-right: 10px;
+}
+
+.top-bar h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0;
+}
+
+.top-bar .auth-section {
+  position: absolute;
+  right: 20px;   /* stick it to the right */
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+.top-bar .login-btn,
+.top-bar .logout-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.top-bar .login-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.top-bar .login-btn:hover {
+  background: #2563eb;
+}
+
+.top-bar .logout-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.top-bar .logout-btn:hover {
+  background: #dc2626;
+}
+
+/* Page Content */
+.page-content {
+  flex: 1;
+  padding: 20px;
+  background: #f9fafb;
+  overflow-y: auto;
+}
